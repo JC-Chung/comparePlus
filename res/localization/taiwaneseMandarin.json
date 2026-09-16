@@ -8,6 +8,7 @@
 	"CMD_CLIPBOARD_DIFF":			"將檔案/選取範圍與剪貼簿比較",
 	"CMD_SVN_DIFF":					"SVN 差異比較",
 	"CMD_GIT_DIFF":					"Git 差異比較",
+	"CMD_GIT_COMMIT_DIFF":			"Git Diff since Commit",
 	"CMD_CLEAR_ACTIVE":				"清除目前比較",
 	"CMD_CLEAR_ALL":				"清除所有比較",
 	"CMD_PREV":						"上一個差異區塊",
@@ -43,7 +44,9 @@
 	"IDC_GUIDE_URL":				"使用者指南",
 	"LIB_NOT_FOUND":				"找不到函式庫",
 
-	"SETTINGS":						"設定",
+	"HDR_NAV_BAR":					"Navigation Bar",
+
+	"HDR_SETTINGS":					"設定",
 	"IDC_MAIN":						"一般",
 	"IDC_FIRST":					"設為第一個比較對象",
 	"IDC_FIRST_NEW":				"設為新檔案",
@@ -87,13 +90,14 @@
 	"IDC_COMPARE_SELECTIONS_TB":	"比較選取範圍",
 	"IDC_CLEAR_COMPARE_TB":			"清除目前比較",
 	"IDC_NAVIGATION_TB":			"導覽指令",
+	"IDC_COMPARE_OPTIONS_TB":		"Compare Options",
 	"IDC_DIFFS_FILTERS_TB":			"差異視覺篩選器",
 	"IDC_NAV_BAR_TB":				"導覽列",
 	"IDOK":							"確定",
 	"IDCANCEL":						"取消",
 	"IDDEFAULT":					"重設",
 
-	"COMPARE_OPTIONS":				"比較選項",
+	"HDR_COMPARE_OPTIONS":			"比較選項",
 	"IDC_DETECT":					"偵測",
 	"IDC_DETECT_MOVES":				"移動行",
 	"IDC_DETECT_SUB_BLOCK_DIFFS":	"子區塊差異",
@@ -114,7 +118,7 @@
 	"IDC_REGEX_INCL_NOMATCH_LINES":	"同時比較不符合的行",
 	"IDC_HIGHLIGHT_REGEX_IGNORES":	"標示已忽略的部分",
 
-	"VISUAL_FILTERS":				"視覺篩選器",
+	"HDR_VISUAL_FILTERS":			"視覺篩選器",
 	"IDC_NOTE":						"注意：第一行永遠不會被隱藏",
 	"IDC_FILTERS":					"差異篩選器",
 	"IDC_HIDE_MATCHES":				"隱藏相符行",
@@ -123,6 +127,9 @@
 	"IDC_HIDE_CHANGED_LINES":		"隱藏已變更行",
 	"IDC_HIDE_MOVED_LINES":			"隱藏移動行",
 	"IDC_SHOW_ONLY_SELECTIONS":		"僅顯示比較中的選取範圍",
+
+	"HDR_GIT_COMMIT":				"Git Diff since Commit",
+	"IDC_GIT_COMMIT_MSG":			"Enter Git commit number, tag or branch name:",
 
 	"CONFIG_DIR_FAIL":			"Notepad++ 外掛程式設定資料夾\n'%s'\n不存在且建立失敗。\n無法寫入設定檔。",
 	"CONFIG_WRITE_FAIL":		"寫入設定檔失敗\n'%s'",
